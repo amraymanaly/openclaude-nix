@@ -8,26 +8,26 @@ Updates are checked hourly and merged automatically within ~30 minutes of a new 
 
 ```bash
 # Run without installing
-nix run github:amraymanaly78/openclaude-nix
+nix run github:amraymanaly/openclaude-nix
 
 # Install into your profile
-nix profile install github:amraymanaly78/openclaude-nix
+nix profile install github:amraymanaly/openclaude-nix
 ```
 
 ## Version Pinning
 
 ```bash
 # Exact version (immutable)
-nix run github:amraymanaly78/openclaude-nix?ref=v0.6.0
+nix run github:amraymanaly/openclaude-nix?ref=v0.6.0
 
 # Latest v0.x (moving)
-nix run github:amraymanaly78/openclaude-nix?ref=v0
+nix run github:amraymanaly/openclaude-nix?ref=v0
 
 # Latest release (moving)
-nix run github:amraymanaly78/openclaude-nix?ref=latest
+nix run github:amraymanaly/openclaude-nix?ref=latest
 
 # Main branch (fastest updates, moving)
-nix run github:amraymanaly78/openclaude-nix
+nix run github:amraymanaly/openclaude-nix
 ```
 
 ## NixOS / Home Manager
@@ -35,7 +35,7 @@ nix run github:amraymanaly78/openclaude-nix
 Add to your flake inputs:
 
 ```nix
-inputs.openclaude-nix.url = "github:amraymanaly78/openclaude-nix";
+inputs.openclaude-nix.url = "github:amraymanaly/openclaude-nix";
 ```
 
 Then use the overlay or package directly:
